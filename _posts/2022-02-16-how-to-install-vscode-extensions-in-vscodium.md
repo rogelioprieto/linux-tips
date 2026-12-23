@@ -44,12 +44,9 @@ cat << 'EOF' > ~/.config/VSCodium/product.json
   }
 }
 EOF
-
+```
 
 2. Restart VSCodium
-
-
-
 
 
 #### Option 2. Using `/usr/share/codium/resources/app/product.json`
