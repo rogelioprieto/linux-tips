@@ -23,7 +23,7 @@ Using `~/.config/VSCodium/product.json` is much cleaner than editing `/usr/share
 
 
 ### Step by step:
-#### Option 1. Using ~/.config/VSCodium/product.json
+#### Option 1. Using ~/.config/VSCodium/product.json (_recommended_)
 
 **NOTE:** Future system `apt` upgrades will overwrite `/usr/share/codium/`.
 
