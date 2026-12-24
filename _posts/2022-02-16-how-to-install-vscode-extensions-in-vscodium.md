@@ -25,7 +25,6 @@ Using `~/.config/VSCodium/product.json` is much cleaner than editing `/usr/share
 ### Step by step:
 #### Option 1. Using ~/.config/VSCodium/product.json (_recommended_)
 
-**NOTE:** Future system `apt` upgrades will overwrite `/usr/share/codium/`.
 
 1. Create the directory (in case you haven't launched VSCodium yet) and write the configuration file.
 Additionally, to make proprietary Microsoft extensions work in VSCodium, **add `"nameShort": "Visual Studio Code"` and `"nameLong": "Visual Studio Code"` to `~/.config/VSCodium/product.json`**.
@@ -50,6 +49,7 @@ EOF
 
 
 #### Option 2. Using `/usr/share/codium/resources/app/product.json`
+**⚠️NOTE:** Future system `apt` upgrades will overwrite `/usr/share/codium/`.
 
 Editing the `/usr/share/codium/resources/app/product.json` file is required. Steps:
 
