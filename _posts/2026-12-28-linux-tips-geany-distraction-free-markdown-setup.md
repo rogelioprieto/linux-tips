@@ -6,10 +6,10 @@ categories: markdown
 
 ## Problem: 
 
-You need edit markdown and you need a lightweight (so fast loading) with preview aside and distraction-free GUI.
+You need to edit Markdown, and you need a lightweight (so fast-loading) GUI with a preview pane and a distraction-free interface.
 
 ## Solution:
-To solve it, you can install and setup Geany editor. This is a complete guide to configuring **Geany** on Ubuntu as a fast, lightweight Markdown editor with a side-by-side live preview.
+To solve this, install and set up the Geany editor. This is a complete guide to configuring Geany on Ubuntu as a fast, lightweight Markdown editor with a side-by-side live preview.
 
 ### Step by step:
 
@@ -214,3 +214,9 @@ To remove the sidebar tab header (`Documents / Symbols / Markdown`) completely:
    }
    ```
 3. Save the file and restart Geany.
+
+
+## Sources:  
+- Geany - The Flyweight IDE. <https://www.geany.org/>
+- General Template Information <https://wiki.geany.org/config/templates>
+- Customizing templates <https://www.geany.org/manual/current/index.html#customizing-templates>
