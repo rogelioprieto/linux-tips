@@ -193,7 +193,7 @@ Open the **View** menu and uncheck:
 
 ---
 
-## _Optional:_ 4. Hide the Sidebar Tab Strip via GTK3 CSS
+##  4. _(Optional)_ Hide the Sidebar Tab Strip via GTK3 CSS
 
 To remove the sidebar tab header (`Documents / Symbols / Markdown`) completely:
 
