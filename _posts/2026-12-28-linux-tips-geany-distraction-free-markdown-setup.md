@@ -220,3 +220,4 @@ To remove the sidebar tab header (`Documents / Symbols / Markdown`) completely:
 - Geany - The Flyweight IDE. <https://www.geany.org/>
 - General Template Information.  <https://wiki.geany.org/config/templates>
 - Customizing templates. <https://www.geany.org/manual/current/index.html#customizing-templates>
+- Google Gemini AI designed the custom template.
